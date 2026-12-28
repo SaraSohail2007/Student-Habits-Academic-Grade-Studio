@@ -1,0 +1,31 @@
+{
+  "target_scheme": "3-Tier (High: A/B, Medium: C, Low: D/F)",
+  "selected_model": "Tuned Random Forest Classifier",
+  "validation_strategy": "5-Fold Stratified GridSearchCV (scoring='f1_macro')",
+  "best_params": {
+    "model__class_weight": "balanced",
+    "model__max_depth": null,
+    "model__min_samples_leaf": 5,
+    "model__min_samples_split": 2,
+    "model__n_estimators": 200
+  },
+  "cv_macro_f1": 0.3916,
+  "majority_baseline_test_accuracy": 0.5075,
+  "train_accuracy": 0.8337,
+  "test_metrics": {
+    "accuracy": 0.3885,
+    "balanced_accuracy": 0.4025,
+    "precision_weighted": 0.4167,
+    "recall_weighted": 0.3885,
+    "f1_weighted": 0.391,
+    "f1_macro": 0.3826
+  },
+  "logistic_regression_test_metrics": {
+    "accuracy": 0.5085,
+    "balanced_accuracy": 0.346,
+    "precision_weighted": 0.3997,
+    "recall_weighted": 0.5085,
+    "f1_weighted": 0.3775,
+    "f1_macro": 0.2685
+  }
+}
